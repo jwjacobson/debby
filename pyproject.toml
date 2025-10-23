@@ -5,5 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "cookiecutter>=2.6.0",
+    "django-tailwind[reload]>=4.2.0",
+    "honcho>=2.0.0",
     "wagtail>=7.1.1",
 ]
